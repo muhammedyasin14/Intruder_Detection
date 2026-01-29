@@ -25,6 +25,7 @@ This project detects human presence via camera feed and triggers alerts when una
 🔌 Modular and scalable design
 
 
+
 🛠️ Tech Stack
 
 Python
@@ -40,6 +41,9 @@ Torch / Ultralytics
 Flask (optional for web dashboard)
 
 SQLite / CSV logs
+
+
+
 🧪 Detection Logic
 
 Capture video from camera
@@ -58,6 +62,9 @@ If person detected:
 
 🔊 Play alarm sound
 
+
+
+
 🔐 Security Use Cases
 
 Home security
@@ -71,6 +78,9 @@ Campus surveillance
 Restricted area monitoring
 
 Smart building systems
+
+
+
 
 🚀 Future Enhancements
 
@@ -89,6 +99,8 @@ Multi-camera support
 Access control system
 
 AI-based threat level classification
+
+
 
 📜 License
 
